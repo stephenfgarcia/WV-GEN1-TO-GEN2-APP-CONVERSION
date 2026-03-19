@@ -1,0 +1,2608 @@
+{
+  "intl": {
+    "en": "OGP PTW"
+  },
+  "name": "OGP PTW",
+  "position": 270000,
+  "color": "#818181",
+  "description": "",
+  "defaultFilePrivacyId": 3,
+  "defaultPrivacyId": 3,
+  "type": 3,
+  "prefix": "OGPT",
+  "statuses": [
+    {
+      "name": "Open",
+      "position": 10000,
+      "color": "#818181",
+      "systemId": "open",
+      "intl": {
+        "en": "Open",
+        "fr": "Ouvert"
+      },
+      "type": "SYSTEM"
+    },
+    {
+      "name": "Closed",
+      "position": 20000,
+      "color": "#4F546A",
+      "systemId": "closed",
+      "intl": {
+        "en": "Closed",
+        "fr": "Fermé"
+      },
+      "type": "SYSTEM"
+    }
+  ],
+  "fields": [
+    {
+      "dataType": "REF_ID",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Case ID",
+        "fr": "N° de Cas"
+      },
+      "iconName": "assignment_outlined",
+      "instructionText": null,
+      "isRequired": true,
+      "isSystem": true,
+      "isVisible": true,
+      "key": "postRef",
+      "label": "Case ID",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 10000,
+      "readOnly": true,
+      "selectOptions": null,
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": null,
+      "shownInList": true,
+      "validations": null,
+      "layoutWebFormPosition": null,
+      "layoutMobileFormPosition": null,
+      "layoutCaseListPosition": 10000,
+      "layoutPrintPosition": 10000,
+      "layoutCaseCardVisibility": true,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "TYPE_ID",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Application"
+      },
+      "iconName": "corporate_fare",
+      "instructionText": null,
+      "isRequired": true,
+      "isSystem": true,
+      "isVisible": true,
+      "key": "typeId",
+      "label": "Application",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 20000,
+      "readOnly": true,
+      "selectOptions": null,
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": null,
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": null,
+      "layoutMobileFormPosition": null,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 20000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "STATUS_ID",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Status",
+        "fr": "Statut"
+      },
+      "iconName": "approval",
+      "instructionText": null,
+      "isRequired": true,
+      "isSystem": true,
+      "isVisible": true,
+      "key": "statusId",
+      "label": "Status",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 30000,
+      "readOnly": false,
+      "selectOptions": null,
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": null,
+      "shownInList": true,
+      "validations": null,
+      "layoutWebFormPosition": 332500,
+      "layoutMobileFormPosition": 20000,
+      "layoutCaseListPosition": 20000,
+      "layoutPrintPosition": null,
+      "layoutCaseCardVisibility": true,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "PRIVACY_ID",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Privacy",
+        "fr": "Droit d'accès"
+      },
+      "iconName": "security",
+      "instructionText": null,
+      "isRequired": true,
+      "isSystem": true,
+      "isVisible": true,
+      "key": "privacyId",
+      "label": "Privacy",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 40000,
+      "readOnly": false,
+      "selectOptions": null,
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": null,
+      "shownInList": true,
+      "validations": null,
+      "layoutWebFormPosition": 335000,
+      "layoutMobileFormPosition": 30000,
+      "layoutCaseListPosition": 30000,
+      "layoutPrintPosition": null,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "TEXT",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Description",
+        "fr": "Commentaires"
+      },
+      "iconName": "format_align_left",
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": true,
+      "isVisible": true,
+      "key": "description",
+      "label": "Description",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 50000,
+      "readOnly": false,
+      "selectOptions": null,
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": null,
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": null,
+      "layoutMobileFormPosition": 40000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": null,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "TAGS",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Tags"
+      },
+      "iconName": "local_offer_outlined",
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": true,
+      "isVisible": true,
+      "key": "tags",
+      "label": "Tags",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 60000,
+      "readOnly": false,
+      "selectOptions": null,
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": null,
+      "shownInList": true,
+      "validations": null,
+      "layoutWebFormPosition": null,
+      "layoutMobileFormPosition": 50000,
+      "layoutCaseListPosition": 40000,
+      "layoutPrintPosition": null,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "OCR",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Extracted texts",
+        "fr": "Textes"
+      },
+      "iconName": "filter_center_focus",
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": true,
+      "isVisible": true,
+      "key": "texts",
+      "label": "Extracted texts",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 70000,
+      "readOnly": false,
+      "selectOptions": null,
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": null,
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": null,
+      "layoutMobileFormPosition": null,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": null,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "FILES",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Files",
+        "fr": "Fichiers"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": true,
+      "isVisible": true,
+      "key": "files",
+      "label": "Files",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 80000,
+      "readOnly": false,
+      "selectOptions": null,
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {
+        "scanningOrder": 1.1
+      },
+      "shownInList": true,
+      "validations": null,
+      "layoutWebFormPosition": null,
+      "layoutMobileFormPosition": 60000,
+      "layoutCaseListPosition": 50000,
+      "layoutPrintPosition": null,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "PEOPLE",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Assignee",
+        "fr": "Responsable"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": true,
+      "isVisible": true,
+      "key": "assignedTo",
+      "label": "Assignee",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 90000,
+      "readOnly": false,
+      "selectOptions": null,
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": null,
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": null,
+      "layoutMobileFormPosition": null,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": null,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "MEM_ID",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Created By",
+        "fr": "Créé par"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": true,
+      "isSystem": true,
+      "isVisible": true,
+      "key": "memId",
+      "label": "Created By",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 100000,
+      "readOnly": true,
+      "selectOptions": null,
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": null,
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": null,
+      "layoutMobileFormPosition": 70000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 100000,
+      "layoutCaseCardVisibility": true,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "DATE",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Created Date",
+        "fr": "Créé le"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": true,
+      "isSystem": true,
+      "isVisible": true,
+      "key": "createdAt",
+      "label": "Created Date",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 110000,
+      "readOnly": true,
+      "selectOptions": null,
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": null,
+      "shownInList": true,
+      "validations": null,
+      "layoutWebFormPosition": null,
+      "layoutMobileFormPosition": null,
+      "layoutCaseListPosition": 60000,
+      "layoutPrintPosition": 110000,
+      "layoutCaseCardVisibility": true,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "DATE",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Last Updated",
+        "fr": "Modifié le"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": true,
+      "isSystem": true,
+      "isVisible": true,
+      "key": "updatedAt",
+      "label": "Last Updated",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 120000,
+      "readOnly": true,
+      "selectOptions": null,
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": null,
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": null,
+      "layoutMobileFormPosition": null,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 120000,
+      "layoutCaseCardVisibility": true,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "MEM_ID",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Last Updated By",
+        "fr": "Modifié par"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": true,
+      "isVisible": true,
+      "key": "lastUpdaterId",
+      "label": "Last Updated By",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 130000,
+      "readOnly": true,
+      "selectOptions": null,
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": null,
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": null,
+      "layoutMobileFormPosition": null,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": null,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "STRING",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Title",
+        "fr": "Titre"
+      },
+      "iconName": "short_text",
+      "instructionText": null,
+      "isRequired": true,
+      "isSystem": true,
+      "isVisible": true,
+      "key": "title",
+      "label": "Title",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 140000,
+      "readOnly": false,
+      "selectOptions": null,
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": null,
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": null,
+      "layoutMobileFormPosition": 10000,
+      "layoutCaseListPosition": 70000,
+      "layoutPrintPosition": 130000,
+      "layoutCaseCardVisibility": true,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "SITE",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Site"
+      },
+      "iconName": "apartment",
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": true,
+      "isVisible": true,
+      "key": "site",
+      "label": "Site",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 150000,
+      "readOnly": false,
+      "selectOptions": null,
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": null,
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": null,
+      "layoutMobileFormPosition": null,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": null,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "PEOPLE_LIST",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Contributors"
+      },
+      "iconName": "groups",
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": true,
+      "isVisible": true,
+      "key": "contributors",
+      "label": "Contributors",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 160000,
+      "readOnly": true,
+      "selectOptions": null,
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": null,
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": null,
+      "layoutMobileFormPosition": null,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": null,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "STRING",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Name of Inspector"
+      },
+      "iconName": "short_text",
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "name_of_inspector",
+      "label": "Name of Inspector",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 170000,
+      "readOnly": false,
+      "selectOptions": null,
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 80000,
+      "layoutMobileFormPosition": 80000,
+      "layoutCaseListPosition": 80000,
+      "layoutPrintPosition": 140000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "STRING",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "INSPECTOR"
+      },
+      "iconName": "short_text",
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "inspector",
+      "label": "INSPECTOR",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 180000,
+      "readOnly": false,
+      "selectOptions": null,
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": null,
+      "layoutMobileFormPosition": null,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 135000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "STRING",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "PTW Number"
+      },
+      "iconName": "short_text",
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "ptw_number",
+      "label": "PTW Number",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 190000,
+      "readOnly": false,
+      "selectOptions": null,
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 90000,
+      "layoutMobileFormPosition": 90000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 150000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "SELECT",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Plant/Facility/Location"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "plant_facility_location",
+      "label": "Plant/Facility/Location",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 200000,
+      "readOnly": false,
+      "selectOptions": [
+        {
+          "id": "1",
+          "value": "Process",
+          "intl": {
+            "en": "Process"
+          },
+          "position": 100
+        },
+        {
+          "id": "2",
+          "value": "Utilities",
+          "intl": {
+            "en": "Utilities"
+          },
+          "position": 200
+        }
+      ],
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 100000,
+      "layoutMobileFormPosition": 100000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 160000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "STRING",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Brief Description of Work"
+      },
+      "iconName": "short_text",
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "brief_description_of_work",
+      "label": "Brief Description of Work",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 210000,
+      "readOnly": false,
+      "selectOptions": null,
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 110000,
+      "layoutMobileFormPosition": 110000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 170000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "SELECT",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Risk Level of Permit"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "risk_level_of_permit",
+      "label": "Risk Level of Permit",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 220000,
+      "readOnly": false,
+      "selectOptions": [
+        {
+          "id": "1",
+          "value": "Low",
+          "intl": {
+            "en": "Low"
+          },
+          "position": 100
+        },
+        {
+          "id": "2",
+          "value": "Medium",
+          "intl": {
+            "en": "Medium"
+          },
+          "position": 200
+        },
+        {
+          "id": "3",
+          "value": "High",
+          "intl": {
+            "en": "High"
+          },
+          "position": 300
+        }
+      ],
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 120000,
+      "layoutMobileFormPosition": 120000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 180000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "STRING",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Remarks/Observations"
+      },
+      "iconName": "short_text",
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "remarks_observations",
+      "label": "Remarks/Observations",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 230000,
+      "readOnly": false,
+      "selectOptions": null,
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 130000,
+      "layoutMobileFormPosition": 130000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 190000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "CHECKBOX",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "I agree that I will not share, copy, reproduce any information and data collected via this form and share them outside Prime Energy"
+      },
+      "iconName": "list",
+      "instructionText": null,
+      "isRequired": true,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "i_agree_that_i_will_not_share__copy__reproduce_any_information_and_data_collected_via_this_form_and_share_them_outside_prime_energy",
+      "label": "I agree that I will not share, copy, reproduce any information and data collected via this form and share them outside Prime Energy",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 240000,
+      "readOnly": false,
+      "selectOptions": [
+        {
+          "id": "1",
+          "value": "Yes",
+          "intl": {
+            "en": "Yes"
+          },
+          "position": 100
+        }
+      ],
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 140000,
+      "layoutMobileFormPosition": 140000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 200000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "STRING",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "AUDIT QUESTIONS"
+      },
+      "iconName": "short_text",
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "audit_questions",
+      "label": "AUDIT QUESTIONS",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 250000,
+      "readOnly": false,
+      "selectOptions": null,
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": null,
+      "layoutMobileFormPosition": null,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 210000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "SELECT",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Is the job and work method clearly described?"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "is_the_job_and_work_method_clearly_described_",
+      "label": "Is the job and work method clearly described?",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 260000,
+      "readOnly": false,
+      "selectOptions": [
+        {
+          "id": "1",
+          "value": "Yes",
+          "intl": {
+            "en": "Yes"
+          },
+          "position": 100
+        },
+        {
+          "id": "2",
+          "value": "No",
+          "intl": {
+            "en": "No"
+          },
+          "position": 200
+        },
+        {
+          "id": "3",
+          "value": "N/A",
+          "intl": {
+            "en": "N/A"
+          },
+          "position": 300
+        }
+      ],
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 150000,
+      "layoutMobileFormPosition": 150000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 220000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "SELECT",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Are any specialist tools and equipment being used clearly defined on the permit?"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "are_any_specialist_tools_and_equipment_being_used_clearly_defined_on_the_permit_",
+      "label": "Are any specialist tools and equipment being used clearly defined on the permit?",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 270000,
+      "readOnly": false,
+      "selectOptions": [
+        {
+          "id": "1",
+          "value": "Yes",
+          "intl": {
+            "en": "Yes"
+          },
+          "position": 100
+        },
+        {
+          "id": "2",
+          "value": "No",
+          "intl": {
+            "en": "No"
+          },
+          "position": 200
+        },
+        {
+          "id": "3",
+          "value": "N/A",
+          "intl": {
+            "en": "N/A"
+          },
+          "position": 300
+        }
+      ],
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 160000,
+      "layoutMobileFormPosition": 160000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 230000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "SELECT",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Was the need for a JHA (ARAT/TRIC) identified during planning?"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "was_the_need_for_a_jha__arat_tric__identified_during_planning_",
+      "label": "Was the need for a JHA (ARAT/TRIC) identified during planning?",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 280000,
+      "readOnly": false,
+      "selectOptions": [
+        {
+          "id": "1",
+          "value": "Yes",
+          "intl": {
+            "en": "Yes"
+          },
+          "position": 100
+        },
+        {
+          "id": "2",
+          "value": "No",
+          "intl": {
+            "en": "No"
+          },
+          "position": 200
+        },
+        {
+          "id": "3",
+          "value": "N/A",
+          "intl": {
+            "en": "N/A"
+          },
+          "position": 300
+        }
+      ],
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 170000,
+      "layoutMobileFormPosition": 170000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 240000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "SELECT",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Is the correct PPE specified on the permit for the task?"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "is_the_correct_ppe_specified_on_the_permit_for_the_task_",
+      "label": "Is the correct PPE specified on the permit for the task?",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 290000,
+      "readOnly": false,
+      "selectOptions": [
+        {
+          "id": "1",
+          "value": "Yes",
+          "intl": {
+            "en": "Yes"
+          },
+          "position": 100
+        },
+        {
+          "id": "2",
+          "value": "No",
+          "intl": {
+            "en": "No"
+          },
+          "position": 200
+        },
+        {
+          "id": "3",
+          "value": "N/A",
+          "intl": {
+            "en": "N/A"
+          },
+          "position": 300
+        }
+      ],
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 180000,
+      "layoutMobileFormPosition": 180000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 250000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "SELECT",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Is the Risk Assessment (JHA/ARAT/TRIC) specific for the Permit work scope?"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "is_the_risk_assessment__jha_arat_tric__specific_for_the_permit_work_scope_",
+      "label": "Is the Risk Assessment (JHA/ARAT/TRIC) specific for the Permit work scope?",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 300000,
+      "readOnly": false,
+      "selectOptions": [
+        {
+          "id": "1",
+          "value": "Yes",
+          "intl": {
+            "en": "Yes"
+          },
+          "position": 100
+        },
+        {
+          "id": "2",
+          "value": "No",
+          "intl": {
+            "en": "No"
+          },
+          "position": 200
+        },
+        {
+          "id": "3",
+          "value": "N/A",
+          "intl": {
+            "en": "N/A"
+          },
+          "position": 300
+        }
+      ],
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 190000,
+      "layoutMobileFormPosition": 190000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 260000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "SELECT",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Has the requirement for work site checks and level of Supervision been specified on the Permit?"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "has_the_requirement_for_work_site_checks_and_level_of_supervision_been_specified_on_the_permit_",
+      "label": "Has the requirement for work site checks and level of Supervision been specified on the Permit?",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 310000,
+      "readOnly": false,
+      "selectOptions": [
+        {
+          "id": "1",
+          "value": "Yes",
+          "intl": {
+            "en": "Yes"
+          },
+          "position": 100
+        },
+        {
+          "id": "2",
+          "value": "No",
+          "intl": {
+            "en": "No"
+          },
+          "position": 200
+        },
+        {
+          "id": "3",
+          "value": "N/A",
+          "intl": {
+            "en": "N/A"
+          },
+          "position": 300
+        }
+      ],
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 200000,
+      "layoutMobileFormPosition": 200000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 270000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "SELECT",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Have the proper authorizations been obtained to implement the controls, isolations, overrides and/or bypassing of safeguarding systems?"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "have_the_proper_authorizations_been_obtained_to_implement_the_controls__isolations__overrides_and_or_bypassing_of_safeguarding_systems_",
+      "label": "Have the proper authorizations been obtained to implement the controls, isolations, overrides and/or bypassing of safeguarding systems?",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 320000,
+      "readOnly": false,
+      "selectOptions": [
+        {
+          "id": "1",
+          "value": "Yes",
+          "intl": {
+            "en": "Yes"
+          },
+          "position": 100
+        },
+        {
+          "id": "2",
+          "value": "No",
+          "intl": {
+            "en": "No"
+          },
+          "position": 200
+        },
+        {
+          "id": "3",
+          "value": "N/A",
+          "intl": {
+            "en": "N/A"
+          },
+          "position": 300
+        }
+      ],
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 210000,
+      "layoutMobileFormPosition": 210000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 280000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "SELECT",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Are controls in place to manage the potential interaction between different work activities (Concurrent Operations)?"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "are_controls_in_place_to_manage_the_potential_interaction_between_different_work_activities__concurrent_operations__",
+      "label": "Are controls in place to manage the potential interaction between different work activities (Concurrent Operations)?",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 330000,
+      "readOnly": false,
+      "selectOptions": [
+        {
+          "id": "1",
+          "value": "Yes",
+          "intl": {
+            "en": "Yes"
+          },
+          "position": 100
+        },
+        {
+          "id": "2",
+          "value": "No",
+          "intl": {
+            "en": "No"
+          },
+          "position": 200
+        },
+        {
+          "id": "3",
+          "value": "N/A",
+          "intl": {
+            "en": "N/A"
+          },
+          "position": 300
+        }
+      ],
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 220000,
+      "layoutMobileFormPosition": 220000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 290000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "SELECT",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Have the Permit Issuer/delegate Area Authority and the Permit Holder visited the worksite together before starting the job, to confirm compliance with the specified controls?"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "have_the_permit_issuer_delegate_area_authority_and_the_permit_holder_visited_the_worksite_together_before_starting_the_job__to_confirm_compliance_with_the_specified_controls_",
+      "label": "Have the Permit Issuer/delegate Area Authority and the Permit Holder visited the worksite together before starting the job, to confirm compliance with the specified controls?",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 340000,
+      "readOnly": false,
+      "selectOptions": [
+        {
+          "id": "1",
+          "value": "Yes",
+          "intl": {
+            "en": "Yes"
+          },
+          "position": 100
+        },
+        {
+          "id": "2",
+          "value": "No",
+          "intl": {
+            "en": "No"
+          },
+          "position": 200
+        },
+        {
+          "id": "3",
+          "value": "N/A",
+          "intl": {
+            "en": "N/A"
+          },
+          "position": 300
+        }
+      ],
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 230000,
+      "layoutMobileFormPosition": 230000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 300000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "SELECT",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Are the specified isolations in place and have they been demonstrated to the Permit Holder, to ensure that the correct equipment is isolated and there is no stored energy or other hazards remaining?"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "are_the_specified_isolations_in_place_and_have_they_been_demonstrated_to_the_permit_holder__to_ensure_that_the_correct_equipment_is_isolated_and_there_is_no_stored_energy_or_other_hazards_remaining_",
+      "label": "Are the specified isolations in place and have they been demonstrated to the Permit Holder, to ensure that the correct equipment is isolated and there is no stored energy or other hazards remaining?",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 350000,
+      "readOnly": false,
+      "selectOptions": [
+        {
+          "id": "1",
+          "value": "Yes",
+          "intl": {
+            "en": "Yes"
+          },
+          "position": 100
+        },
+        {
+          "id": "2",
+          "value": "No",
+          "intl": {
+            "en": "No"
+          },
+          "position": 200
+        },
+        {
+          "id": "3",
+          "value": "N/A",
+          "intl": {
+            "en": "N/A"
+          },
+          "position": 300
+        }
+      ],
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 240000,
+      "layoutMobileFormPosition": 240000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 310000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "SELECT",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Are hazards and control measures clearly described and communicated to the Permit Holder by the Permit Issuer?"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "are_hazards_and_control_measures_clearly_described_and_communicated_to_the_permit_holder_by_the_permit_issuer_",
+      "label": "Are hazards and control measures clearly described and communicated to the Permit Holder by the Permit Issuer?",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 360000,
+      "readOnly": false,
+      "selectOptions": [
+        {
+          "id": "1",
+          "value": "Yes",
+          "intl": {
+            "en": "Yes"
+          },
+          "position": 100
+        },
+        {
+          "id": "2",
+          "value": "No",
+          "intl": {
+            "en": "No"
+          },
+          "position": 200
+        },
+        {
+          "id": "3",
+          "value": "N/A",
+          "intl": {
+            "en": "N/A"
+          },
+          "position": 300
+        }
+      ],
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 250000,
+      "layoutMobileFormPosition": 250000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 320000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "SELECT",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Is the work permit valid, within time frame, authorized signatories and supporting documents/certificates as required?"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "is_the_work_permit_valid__within_time_frame__authorized_signatories_and_supporting_documents_certificates_as_required_",
+      "label": "Is the work permit valid, within time frame, authorized signatories and supporting documents/certificates as required?",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 370000,
+      "readOnly": false,
+      "selectOptions": [
+        {
+          "id": "1",
+          "value": "Yes",
+          "intl": {
+            "en": "Yes"
+          },
+          "position": 100
+        },
+        {
+          "id": "2",
+          "value": "No",
+          "intl": {
+            "en": "No"
+          },
+          "position": 200
+        },
+        {
+          "id": "3",
+          "value": "N/A",
+          "intl": {
+            "en": "N/A"
+          },
+          "position": 300
+        }
+      ],
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 260000,
+      "layoutMobileFormPosition": 260000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 330000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "SELECT",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Has the Holder communicated to members of the work party the information on hazards, precautions and actions in the event of an emergency or change in conditions, and confirmed their understanding?"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "has_the_holder_communicated_to_members_of_the_work_party_the_information_on_hazards__precautions_and_actions_in_the_event_of_an_emergency_or_change_in_conditions__and_confirmed_their_understanding_",
+      "label": "Has the Holder communicated to members of the work party the information on hazards, precautions and actions in the event of an emergency or change in conditions, and confirmed their understanding?",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 380000,
+      "readOnly": false,
+      "selectOptions": [
+        {
+          "id": "1",
+          "value": "Yes",
+          "intl": {
+            "en": "Yes"
+          },
+          "position": 100
+        },
+        {
+          "id": "2",
+          "value": "No",
+          "intl": {
+            "en": "No"
+          },
+          "position": 200
+        },
+        {
+          "id": "3",
+          "value": "N/A",
+          "intl": {
+            "en": "N/A"
+          },
+          "position": 300
+        }
+      ],
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 270000,
+      "layoutMobileFormPosition": 270000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 340000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "SELECT",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Do the workers understand the required controls, including those that may not be specified on permit, such as health and environmental issues?"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "do_the_workers_understand_the_required_controls__including_those_that_may_not_be_specified_on_permit__such_as_health_and_environmental_issues_",
+      "label": "Do the workers understand the required controls, including those that may not be specified on permit, such as health and environmental issues?",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 390000,
+      "readOnly": false,
+      "selectOptions": [
+        {
+          "id": "1",
+          "value": "Yes",
+          "intl": {
+            "en": "Yes"
+          },
+          "position": 100
+        },
+        {
+          "id": "2",
+          "value": "No",
+          "intl": {
+            "en": "No"
+          },
+          "position": 200
+        },
+        {
+          "id": "3",
+          "value": "N/A",
+          "intl": {
+            "en": "N/A"
+          },
+          "position": 300
+        }
+      ],
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 280000,
+      "layoutMobileFormPosition": 280000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 350000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "SELECT",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Has the Permit and/or JHA TRIC been updated to include any additional hazards/controls identified by members of work party, if applicable?"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "has_the_permit_and_or_jha_tric_been_updated_to_include_any_additional_hazards_controls_identified_by_members_of_work_party__if_applicable_",
+      "label": "Has the Permit and/or JHA TRIC been updated to include any additional hazards/controls identified by members of work party, if applicable?",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 400000,
+      "readOnly": false,
+      "selectOptions": [
+        {
+          "id": "1",
+          "value": "Yes",
+          "intl": {
+            "en": "Yes"
+          },
+          "position": 100
+        },
+        {
+          "id": "2",
+          "value": "No",
+          "intl": {
+            "en": "No"
+          },
+          "position": 200
+        },
+        {
+          "id": "3",
+          "value": "N/A",
+          "intl": {
+            "en": "N/A"
+          },
+          "position": 300
+        }
+      ],
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 290000,
+      "layoutMobileFormPosition": 290000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 360000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "SELECT",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Are all the permit control measures, including PPE in place and is the prescribed work method adhered to, including satisfactory housekeeping?"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "are_all_the_permit_control_measures__including_ppe_in_place_and_is_the_prescribed_work_method_adhered_to__including_satisfactory_housekeeping_",
+      "label": "Are all the permit control measures, including PPE in place and is the prescribed work method adhered to, including satisfactory housekeeping?",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 410000,
+      "readOnly": false,
+      "selectOptions": [
+        {
+          "id": "1",
+          "value": "Yes",
+          "intl": {
+            "en": "Yes"
+          },
+          "position": 100
+        },
+        {
+          "id": "2",
+          "value": "No",
+          "intl": {
+            "en": "No"
+          },
+          "position": 200
+        },
+        {
+          "id": "3",
+          "value": "N/A",
+          "intl": {
+            "en": "N/A"
+          },
+          "position": 300
+        }
+      ],
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 300000,
+      "layoutMobileFormPosition": 300000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 370000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "SELECT",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Has the Permit Holder ensured the job is executed with the appropriate number of people, and specified level of Supervision?"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "has_the_permit_holder_ensured_the_job_is_executed_with_the_appropriate_number_of_people__and_specified_level_of_supervision_",
+      "label": "Has the Permit Holder ensured the job is executed with the appropriate number of people, and specified level of Supervision?",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 420000,
+      "readOnly": false,
+      "selectOptions": [
+        {
+          "id": "1",
+          "value": "Yes",
+          "intl": {
+            "en": "Yes"
+          },
+          "position": 100
+        },
+        {
+          "id": "2",
+          "value": "No",
+          "intl": {
+            "en": "No"
+          },
+          "position": 200
+        },
+        {
+          "id": "3",
+          "value": "N/A",
+          "intl": {
+            "en": "N/A"
+          },
+          "position": 300
+        }
+      ],
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 310000,
+      "layoutMobileFormPosition": 310000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 380000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "SELECT",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Is a copy of the Permit available at the worksite, or with the Permit Holder?"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "is_a_copy_of_the_permit_available_at_the_worksite__or_with_the_permit_holder_",
+      "label": "Is a copy of the Permit available at the worksite, or with the Permit Holder?",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 430000,
+      "readOnly": false,
+      "selectOptions": [
+        {
+          "id": "1",
+          "value": "Yes",
+          "intl": {
+            "en": "Yes"
+          },
+          "position": 100
+        },
+        {
+          "id": "2",
+          "value": "No",
+          "intl": {
+            "en": "No"
+          },
+          "position": 200
+        },
+        {
+          "id": "3",
+          "value": "N/A",
+          "intl": {
+            "en": "N/A"
+          },
+          "position": 300
+        }
+      ],
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 320000,
+      "layoutMobileFormPosition": 320000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 390000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    },
+    {
+      "dataType": "SELECT",
+      "description": null,
+      "descriptionIntl": null,
+      "helper": null,
+      "helperTextIntl": null,
+      "intl": {
+        "en": "Has work completion, suspension or extension over Shift Handover been managed in accordance with PTW procedure?"
+      },
+      "iconName": null,
+      "instructionText": null,
+      "isRequired": false,
+      "isSystem": false,
+      "isVisible": true,
+      "key": "has_work_completion__suspension_or_extension_over_shift_handover_been_managed_in_accordance_with_ptw_procedure_",
+      "label": "Has work completion, suspension or extension over Shift Handover been managed in accordance with PTW procedure?",
+      "logics": null,
+      "lookupSettings": null,
+      "position": 440000,
+      "readOnly": false,
+      "selectOptions": [
+        {
+          "id": "1",
+          "value": "Yes",
+          "intl": {
+            "en": "Yes"
+          },
+          "position": 100
+        },
+        {
+          "id": "2",
+          "value": "No",
+          "intl": {
+            "en": "No"
+          },
+          "position": 200
+        },
+        {
+          "id": "3",
+          "value": "N/A",
+          "intl": {
+            "en": "N/A"
+          },
+          "position": 300
+        }
+      ],
+      "defaultValue": null,
+      "attachmentSettings": null,
+      "remarkSettings": null,
+      "settings": {},
+      "shownInList": false,
+      "validations": null,
+      "layoutWebFormPosition": 330000,
+      "layoutMobileFormPosition": 330000,
+      "layoutCaseListPosition": null,
+      "layoutPrintPosition": 400000,
+      "layoutCaseCardVisibility": false,
+      "linkableAppIds": null,
+      "linkableAppMapping": null
+    }
+  ],
+  "layouts": {
+    "form": {
+      "kind": "form",
+      "fields": [
+        {
+          "id": 1,
+          "key": "name_of_inspector",
+          "dataType": "STRING",
+          "label": "Name of Inspector"
+        },
+        {
+          "id": 2,
+          "key": "ptw_number",
+          "dataType": "STRING",
+          "label": "PTW Number"
+        },
+        {
+          "id": 3,
+          "key": "plant_facility_location",
+          "dataType": "SELECT",
+          "label": "Plant/Facility/Location"
+        },
+        {
+          "id": 4,
+          "key": "brief_description_of_work",
+          "dataType": "STRING",
+          "label": "Brief Description of Work"
+        },
+        {
+          "id": 5,
+          "key": "risk_level_of_permit",
+          "dataType": "SELECT",
+          "label": "Risk Level of Permit"
+        },
+        {
+          "id": 6,
+          "key": "remarks_observations",
+          "dataType": "STRING",
+          "label": "Remarks/Observations"
+        },
+        {
+          "id": 7,
+          "key": "i_agree_that_i_will_not_share__copy__reproduce_any_information_and_data_collected_via_this_form_and_share_them_outside_prime_energy",
+          "dataType": "CHECKBOX",
+          "label": "I agree that I will not share, copy, reproduce any information and data collected via this form and share them outside Prime Energy"
+        },
+        {
+          "id": 8,
+          "key": "is_the_job_and_work_method_clearly_described_",
+          "dataType": "SELECT",
+          "label": "Is the job and work method clearly described?"
+        },
+        {
+          "id": 9,
+          "key": "are_any_specialist_tools_and_equipment_being_used_clearly_defined_on_the_permit_",
+          "dataType": "SELECT",
+          "label": "Are any specialist tools and equipment being used clearly defined on the permit?"
+        },
+        {
+          "id": 10,
+          "key": "was_the_need_for_a_jha__arat_tric__identified_during_planning_",
+          "dataType": "SELECT",
+          "label": "Was the need for a JHA (ARAT/TRIC) identified during planning?"
+        },
+        {
+          "id": 11,
+          "key": "is_the_correct_ppe_specified_on_the_permit_for_the_task_",
+          "dataType": "SELECT",
+          "label": "Is the correct PPE specified on the permit for the task?"
+        },
+        {
+          "id": 12,
+          "key": "is_the_risk_assessment__jha_arat_tric__specific_for_the_permit_work_scope_",
+          "dataType": "SELECT",
+          "label": "Is the Risk Assessment (JHA/ARAT/TRIC) specific for the Permit work scope?"
+        },
+        {
+          "id": 13,
+          "key": "has_the_requirement_for_work_site_checks_and_level_of_supervision_been_specified_on_the_permit_",
+          "dataType": "SELECT",
+          "label": "Has the requirement for work site checks and level of Supervision been specified on the Permit?"
+        },
+        {
+          "id": 14,
+          "key": "have_the_proper_authorizations_been_obtained_to_implement_the_controls__isolations__overrides_and_or_bypassing_of_safeguarding_systems_",
+          "dataType": "SELECT",
+          "label": "Have the proper authorizations been obtained to implement the controls, isolations, overrides and/or bypassing of safeguarding systems?"
+        },
+        {
+          "id": 15,
+          "key": "are_controls_in_place_to_manage_the_potential_interaction_between_different_work_activities__concurrent_operations__",
+          "dataType": "SELECT",
+          "label": "Are controls in place to manage the potential interaction between different work activities (Concurrent Operations)?"
+        },
+        {
+          "id": 16,
+          "key": "have_the_permit_issuer_delegate_area_authority_and_the_permit_holder_visited_the_worksite_together_before_starting_the_job__to_confirm_compliance_with_the_specified_controls_",
+          "dataType": "SELECT",
+          "label": "Have the Permit Issuer/delegate Area Authority and the Permit Holder visited the worksite together before starting the job, to confirm compliance with the specified controls?"
+        },
+        {
+          "id": 17,
+          "key": "are_the_specified_isolations_in_place_and_have_they_been_demonstrated_to_the_permit_holder__to_ensure_that_the_correct_equipment_is_isolated_and_there_is_no_stored_energy_or_other_hazards_remaining_",
+          "dataType": "SELECT",
+          "label": "Are the specified isolations in place and have they been demonstrated to the Permit Holder, to ensure that the correct equipment is isolated and there is no stored energy or other hazards remaining?"
+        },
+        {
+          "id": 18,
+          "key": "are_hazards_and_control_measures_clearly_described_and_communicated_to_the_permit_holder_by_the_permit_issuer_",
+          "dataType": "SELECT",
+          "label": "Are hazards and control measures clearly described and communicated to the Permit Holder by the Permit Issuer?"
+        },
+        {
+          "id": 19,
+          "key": "is_the_work_permit_valid__within_time_frame__authorized_signatories_and_supporting_documents_certificates_as_required_",
+          "dataType": "SELECT",
+          "label": "Is the work permit valid, within time frame, authorized signatories and supporting documents/certificates as required?"
+        },
+        {
+          "id": 20,
+          "key": "has_the_holder_communicated_to_members_of_the_work_party_the_information_on_hazards__precautions_and_actions_in_the_event_of_an_emergency_or_change_in_conditions__and_confirmed_their_understanding_",
+          "dataType": "SELECT",
+          "label": "Has the Holder communicated to members of the work party the information on hazards, precautions and actions in the event of an emergency or change in conditions, and confirmed their understanding?"
+        },
+        {
+          "id": 21,
+          "key": "do_the_workers_understand_the_required_controls__including_those_that_may_not_be_specified_on_permit__such_as_health_and_environmental_issues_",
+          "dataType": "SELECT",
+          "label": "Do the workers understand the required controls, including those that may not be specified on permit, such as health and environmental issues?"
+        },
+        {
+          "id": 22,
+          "key": "has_the_permit_and_or_jha_tric_been_updated_to_include_any_additional_hazards_controls_identified_by_members_of_work_party__if_applicable_",
+          "dataType": "SELECT",
+          "label": "Has the Permit and/or JHA TRIC been updated to include any additional hazards/controls identified by members of work party, if applicable?"
+        },
+        {
+          "id": 23,
+          "key": "are_all_the_permit_control_measures__including_ppe_in_place_and_is_the_prescribed_work_method_adhered_to__including_satisfactory_housekeeping_",
+          "dataType": "SELECT",
+          "label": "Are all the permit control measures, including PPE in place and is the prescribed work method adhered to, including satisfactory housekeeping?"
+        },
+        {
+          "id": 24,
+          "key": "has_the_permit_holder_ensured_the_job_is_executed_with_the_appropriate_number_of_people__and_specified_level_of_supervision_",
+          "dataType": "SELECT",
+          "label": "Has the Permit Holder ensured the job is executed with the appropriate number of people, and specified level of Supervision?"
+        },
+        {
+          "id": 25,
+          "key": "is_a_copy_of_the_permit_available_at_the_worksite__or_with_the_permit_holder_",
+          "dataType": "SELECT",
+          "label": "Is a copy of the Permit available at the worksite, or with the Permit Holder?"
+        },
+        {
+          "id": 26,
+          "key": "has_work_completion__suspension_or_extension_over_shift_handover_been_managed_in_accordance_with_ptw_procedure_",
+          "dataType": "SELECT",
+          "label": "Has work completion, suspension or extension over Shift Handover been managed in accordance with PTW procedure?"
+        },
+        {
+          "id": 27,
+          "key": "statusId",
+          "dataType": "STATUS_ID",
+          "label": "Status"
+        },
+        {
+          "id": 28,
+          "key": "privacyId",
+          "dataType": "PRIVACY_ID",
+          "label": "Privacy"
+        }
+      ]
+    },
+    "list": {
+      "kind": "list",
+      "fields": [
+        {
+          "id": 29,
+          "key": "postRef",
+          "dataType": "REF_ID",
+          "label": "Case ID"
+        },
+        {
+          "id": 30,
+          "key": "statusId",
+          "dataType": "STATUS_ID",
+          "label": "Status"
+        },
+        {
+          "id": 31,
+          "key": "privacyId",
+          "dataType": "PRIVACY_ID",
+          "label": "Privacy"
+        },
+        {
+          "id": 32,
+          "key": "tags",
+          "dataType": "TAGS",
+          "label": "Tags"
+        },
+        {
+          "id": 33,
+          "key": "files",
+          "dataType": "FILES",
+          "label": "Files"
+        },
+        {
+          "id": 34,
+          "key": "createdAt",
+          "dataType": "DATE",
+          "label": "Created Date"
+        },
+        {
+          "id": 35,
+          "key": "title",
+          "dataType": "STRING",
+          "label": "Title"
+        },
+        {
+          "id": 36,
+          "key": "name_of_inspector",
+          "dataType": "STRING",
+          "label": "Name of Inspector"
+        }
+      ]
+    },
+    "card": {
+      "kind": "card",
+      "fields": [
+        {
+          "id": 37,
+          "key": "postRef",
+          "dataType": "REF_ID",
+          "label": "Case ID"
+        },
+        {
+          "id": 38,
+          "key": "statusId",
+          "dataType": "STATUS_ID",
+          "label": "Status"
+        },
+        {
+          "id": 39,
+          "key": "memId",
+          "dataType": "MEM_ID",
+          "label": "Created By"
+        },
+        {
+          "id": 40,
+          "key": "createdAt",
+          "dataType": "DATE",
+          "label": "Created Date"
+        },
+        {
+          "id": 41,
+          "key": "updatedAt",
+          "dataType": "DATE",
+          "label": "Last Updated"
+        },
+        {
+          "id": 42,
+          "key": "title",
+          "dataType": "STRING",
+          "label": "Title"
+        }
+      ]
+    },
+    "report": {
+      "kind": "report",
+      "fields": [
+        {
+          "id": 43,
+          "key": "postRef",
+          "dataType": "REF_ID",
+          "label": "Case ID"
+        },
+        {
+          "id": 44,
+          "key": "typeId",
+          "dataType": "TYPE_ID",
+          "label": "Application"
+        },
+        {
+          "id": 45,
+          "key": "memId",
+          "dataType": "MEM_ID",
+          "label": "Created By"
+        },
+        {
+          "id": 46,
+          "key": "createdAt",
+          "dataType": "DATE",
+          "label": "Created Date"
+        },
+        {
+          "id": 47,
+          "key": "updatedAt",
+          "dataType": "DATE",
+          "label": "Last Updated"
+        },
+        {
+          "id": 48,
+          "key": "title",
+          "dataType": "STRING",
+          "label": "Title"
+        },
+        {
+          "id": 49,
+          "key": "inspector",
+          "dataType": "STRING",
+          "label": "INSPECTOR"
+        },
+        {
+          "id": 50,
+          "key": "name_of_inspector",
+          "dataType": "STRING",
+          "label": "Name of Inspector"
+        },
+        {
+          "id": 51,
+          "key": "ptw_number",
+          "dataType": "STRING",
+          "label": "PTW Number"
+        },
+        {
+          "id": 52,
+          "key": "plant_facility_location",
+          "dataType": "SELECT",
+          "label": "Plant/Facility/Location"
+        },
+        {
+          "id": 53,
+          "key": "brief_description_of_work",
+          "dataType": "STRING",
+          "label": "Brief Description of Work"
+        },
+        {
+          "id": 54,
+          "key": "risk_level_of_permit",
+          "dataType": "SELECT",
+          "label": "Risk Level of Permit"
+        },
+        {
+          "id": 55,
+          "key": "remarks_observations",
+          "dataType": "STRING",
+          "label": "Remarks/Observations"
+        },
+        {
+          "id": 56,
+          "key": "i_agree_that_i_will_not_share__copy__reproduce_any_information_and_data_collected_via_this_form_and_share_them_outside_prime_energy",
+          "dataType": "CHECKBOX",
+          "label": "I agree that I will not share, copy, reproduce any information and data collected via this form and share them outside Prime Energy"
+        },
+        {
+          "id": 57,
+          "key": "audit_questions",
+          "dataType": "STRING",
+          "label": "AUDIT QUESTIONS"
+        },
+        {
+          "id": 58,
+          "key": "is_the_job_and_work_method_clearly_described_",
+          "dataType": "SELECT",
+          "label": "Is the job and work method clearly described?"
+        },
+        {
+          "id": 59,
+          "key": "are_any_specialist_tools_and_equipment_being_used_clearly_defined_on_the_permit_",
+          "dataType": "SELECT",
+          "label": "Are any specialist tools and equipment being used clearly defined on the permit?"
+        },
+        {
+          "id": 60,
+          "key": "was_the_need_for_a_jha__arat_tric__identified_during_planning_",
+          "dataType": "SELECT",
+          "label": "Was the need for a JHA (ARAT/TRIC) identified during planning?"
+        },
+        {
+          "id": 61,
+          "key": "is_the_correct_ppe_specified_on_the_permit_for_the_task_",
+          "dataType": "SELECT",
+          "label": "Is the correct PPE specified on the permit for the task?"
+        },
+        {
+          "id": 62,
+          "key": "is_the_risk_assessment__jha_arat_tric__specific_for_the_permit_work_scope_",
+          "dataType": "SELECT",
+          "label": "Is the Risk Assessment (JHA/ARAT/TRIC) specific for the Permit work scope?"
+        },
+        {
+          "id": 63,
+          "key": "has_the_requirement_for_work_site_checks_and_level_of_supervision_been_specified_on_the_permit_",
+          "dataType": "SELECT",
+          "label": "Has the requirement for work site checks and level of Supervision been specified on the Permit?"
+        },
+        {
+          "id": 64,
+          "key": "have_the_proper_authorizations_been_obtained_to_implement_the_controls__isolations__overrides_and_or_bypassing_of_safeguarding_systems_",
+          "dataType": "SELECT",
+          "label": "Have the proper authorizations been obtained to implement the controls, isolations, overrides and/or bypassing of safeguarding systems?"
+        },
+        {
+          "id": 65,
+          "key": "are_controls_in_place_to_manage_the_potential_interaction_between_different_work_activities__concurrent_operations__",
+          "dataType": "SELECT",
+          "label": "Are controls in place to manage the potential interaction between different work activities (Concurrent Operations)?"
+        },
+        {
+          "id": 66,
+          "key": "have_the_permit_issuer_delegate_area_authority_and_the_permit_holder_visited_the_worksite_together_before_starting_the_job__to_confirm_compliance_with_the_specified_controls_",
+          "dataType": "SELECT",
+          "label": "Have the Permit Issuer/delegate Area Authority and the Permit Holder visited the worksite together before starting the job, to confirm compliance with the specified controls?"
+        },
+        {
+          "id": 67,
+          "key": "are_the_specified_isolations_in_place_and_have_they_been_demonstrated_to_the_permit_holder__to_ensure_that_the_correct_equipment_is_isolated_and_there_is_no_stored_energy_or_other_hazards_remaining_",
+          "dataType": "SELECT",
+          "label": "Are the specified isolations in place and have they been demonstrated to the Permit Holder, to ensure that the correct equipment is isolated and there is no stored energy or other hazards remaining?"
+        },
+        {
+          "id": 68,
+          "key": "are_hazards_and_control_measures_clearly_described_and_communicated_to_the_permit_holder_by_the_permit_issuer_",
+          "dataType": "SELECT",
+          "label": "Are hazards and control measures clearly described and communicated to the Permit Holder by the Permit Issuer?"
+        },
+        {
+          "id": 69,
+          "key": "is_the_work_permit_valid__within_time_frame__authorized_signatories_and_supporting_documents_certificates_as_required_",
+          "dataType": "SELECT",
+          "label": "Is the work permit valid, within time frame, authorized signatories and supporting documents/certificates as required?"
+        },
+        {
+          "id": 70,
+          "key": "has_the_holder_communicated_to_members_of_the_work_party_the_information_on_hazards__precautions_and_actions_in_the_event_of_an_emergency_or_change_in_conditions__and_confirmed_their_understanding_",
+          "dataType": "SELECT",
+          "label": "Has the Holder communicated to members of the work party the information on hazards, precautions and actions in the event of an emergency or change in conditions, and confirmed their understanding?"
+        },
+        {
+          "id": 71,
+          "key": "do_the_workers_understand_the_required_controls__including_those_that_may_not_be_specified_on_permit__such_as_health_and_environmental_issues_",
+          "dataType": "SELECT",
+          "label": "Do the workers understand the required controls, including those that may not be specified on permit, such as health and environmental issues?"
+        },
+        {
+          "id": 72,
+          "key": "has_the_permit_and_or_jha_tric_been_updated_to_include_any_additional_hazards_controls_identified_by_members_of_work_party__if_applicable_",
+          "dataType": "SELECT",
+          "label": "Has the Permit and/or JHA TRIC been updated to include any additional hazards/controls identified by members of work party, if applicable?"
+        },
+        {
+          "id": 73,
+          "key": "are_all_the_permit_control_measures__including_ppe_in_place_and_is_the_prescribed_work_method_adhered_to__including_satisfactory_housekeeping_",
+          "dataType": "SELECT",
+          "label": "Are all the permit control measures, including PPE in place and is the prescribed work method adhered to, including satisfactory housekeeping?"
+        },
+        {
+          "id": 74,
+          "key": "has_the_permit_holder_ensured_the_job_is_executed_with_the_appropriate_number_of_people__and_specified_level_of_supervision_",
+          "dataType": "SELECT",
+          "label": "Has the Permit Holder ensured the job is executed with the appropriate number of people, and specified level of Supervision?"
+        },
+        {
+          "id": 75,
+          "key": "is_a_copy_of_the_permit_available_at_the_worksite__or_with_the_permit_holder_",
+          "dataType": "SELECT",
+          "label": "Is a copy of the Permit available at the worksite, or with the Permit Holder?"
+        },
+        {
+          "id": 76,
+          "key": "has_work_completion__suspension_or_extension_over_shift_handover_been_managed_in_accordance_with_ptw_procedure_",
+          "dataType": "SELECT",
+          "label": "Has work completion, suspension or extension over Shift Handover been managed in accordance with PTW procedure?"
+        }
+      ]
+    },
+    "flow": {
+      "kind": "flow",
+      "fields": []
+    }
+  },
+  "responseTemplates": null,
+  "sites": null,
+  "_exportMeta": {
+    "version": "1.0.0",
+    "exportedAt": "2026-03-19T02:27:43.694Z",
+    "sourceAppId": 51
+  }
+}
